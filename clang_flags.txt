@@ -1,0 +1,17 @@
+-D_FORTIFY_SOURCE=3
+-fsanitize=address,undefined
+-fstack-protector-strong
+-march=native
+-O3
+-std=c2y
+-Wall
+-Werror
+-Weverything
+-Wno-declaration-after-statement
+-Wno-disabled-macro-expansion
+-Wno-old-style-cast
+-Wno-padded
+-Wno-reserved-id-macro
+-Wno-switch-default
+-Wno-unsafe-buffer-usage
+-Wno-used-but-marked-unused
