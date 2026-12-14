@@ -3,6 +3,30 @@
  * @brief Implementation of linear regression using sine and cosine basis functions.
  * clang @../clang_flags.txt ./ex8_regression.c -lm -o ./ex8_regression.exe
  * gcc @../gcc_flags.txt ./ex8_regression.c -lm -o ./ex8_regression.exe
+ * 
+ * Output:
+Starting point: 0
+Function g1(x) = sin(x) starting from 0 got to 0 after 1 iterations
+Function g2(x) = cos(x) starting from 0 got to 0.739085 after 47 iterations
+Starting point: 1
+Function g1(x) = sin(x) starting from 1 got to 0.168852 after 100 iterations
+Function g2(x) = cos(x) starting from 1 got to 0.739085 after 46 iterations
+Starting point: -2
+Function g1(x) = sin(x) starting from -2 got to -0.169261 after 100 iterations
+Function g2(x) = cos(x) starting from -2 got to 0.739085 after 47 iterations
+Starting point: 3
+Function g1(x) = sin(x) starting from 3 got to 0.109556 after 100 iterations
+Function g2(x) = cos(x) starting from 3 got to 0.739085 after 47 iterations
+Starting point: -0.5
+Function g1(x) = sin(x) starting from -0.5 got to -0.162675 after 100 iterations
+Function g2(x) = cos(x) starting from -0.5 got to 0.739085 after 45 iterations
+Starting point: 0.02
+Function g1(x) = sin(x) starting from 0.02 got to 0.019868 after 100 iterations
+Function g2(x) = cos(x) starting from 0.02 got to 0.739085 after 47 iterations
+Function sin(x_n) * sqrt(n) starting from 1 got to 1.464 after 10 iterations
+Function sin(x_n) * sqrt(n) starting from 1 got to 1.68852 after 100 iterations
+Function sin(x_n) * sqrt(n) starting from 1 got to 1.72638 after 1000 iterations
+Function sin(x_n) * sqrt(n) starting from 1 got to 1.73136 after 10000 iterations
  */
 
 #include <stdio.h>
